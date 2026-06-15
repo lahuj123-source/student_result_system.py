@@ -1,0 +1,8 @@
+<button onclick="changeColor()">Change Color</button>
+
+<script>
+function changeColor() {
+  document.body.style.backgroundColor = "black";
+  document.body.style.color = "white";
+}
+</script>
